@@ -5,4 +5,4 @@ Built a multi-dimensional churn risk model synthesizing tenure, plan type, and s
 
 ## 🔗 Quick Links
 * 📄 **Full Report:** [Download Churn Analysis Report (PDF)](./Churn%20Analysis%20Report.pdf)
-* 💻 **Interactive Code & Visuals:** [Open HTML Analysis]([https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/analysis.html](https://github.com/JewelH9/Customer-Churn-Analysis-Project/blob/main/churn_analysis.html))
+* 💻 **Interactive Code & Visuals:** [Open HTML Analysis](https://JewelH9.github.io/Customer-Churn-Analysis-Project/churn_analysis.html)
